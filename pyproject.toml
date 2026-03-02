@@ -1,0 +1,13 @@
+
+[project]
+name = "pulsetechops-slo-linter"
+version = "0.1.0"
+description = "PulseTechOps open-source tool"
+authors = [{name = "Arunsanthoshkumar Annamalai"}]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["pyyaml"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
